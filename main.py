@@ -18,7 +18,7 @@ warnings.filterwarnings('ignore')
 
 # Configuración de la página
 st.set_page_config(
-    page_title="Dashboard de Optimización",
+    page_title="Dashboard de Optimización - MPO - G01",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -316,8 +316,8 @@ def graficar_region_factible(ganancia_x, ganancia_y, horas_maquina, materia_prim
 # =============================================
 
 # Título principal
-st.title("📊 Dashboard de Optimización Lineal")
-st.markdown("### Dualidad y Análisis de Sensibilidad con SciPy")
+st.title("📊 Modelos Prescriptivos y Optimización")
+st.markdown("### Dualidad y Análisis de Sensibilidad - Grupo 01 ")
 st.markdown("---")
 
 # =============================================
@@ -375,7 +375,7 @@ with st.sidebar:
     """)
     
     st.markdown("---")
-    st.caption("💡 Desarrollado con SciPy (Open Source)")
+    st.caption("💡 Desarrollado por el Grupo 01 con SciPy (Open Source)")
 
 # =============================================
 # RESOLVER MODELO
